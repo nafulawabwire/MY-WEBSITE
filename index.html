@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nafula .F. Grace | MBA-Qualified Virtual Assistant</title>
+<meta name="description" content="MBA-qualified Virtual Assistant providing administrative, financial, and digital support to entrepreneurs and businesses worldwide.">
+<meta name="keywords" content="Virtual Assistant, Finance VA, Administrative Support, Remote Assistant, Social Media Manager">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FontAwesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    background-color: #f4f4f9;
+    color: #333;
+    scroll-behavior: smooth;
+  }
+  a { text-decoration: none; }
+
+  nav {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+  nav a {
+    color: #001f4d;
+    font-weight: 600;
+    padding: 5px 10px;
+  }
+  nav a:hover { color: #ff5722; border-bottom: 2px solid #ff5722; }
+
+  header {
+    background: linear-gradient(rgba(0,31,77,0.85), rgba(0,31,77,0.85)), url('https://images.unsplash.com/photo-1581091215363-b1f1d8c44f09?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+    color: #fff;
+    padding: 120px 20px 80px 20px;
+    text-align: center;
+  }
+  header h1 { font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+  header p { font-size: 20px; max-width: 850px; margin: 0 auto 30px; }
+  .cta-button {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: #ff5722;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  .cta-button:hover { background-color: #e64a19; transform: translateY(-3px); }
+
+  .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+
+  section { margin-bottom: 70px; }
+  h2 { color: #001f4d; font-weight: 700; font-size: 28px; border-bottom: 3px solid #001f4d; display: inline-block; padding-bottom: 5px; margin-bottom: 25px; }
+
+  /* Skills */
+  .skills ul { list-style: none; padding-left: 0; font-size: 16px; margin-top: 10px; }
+  .skills li { margin: 10px 0; display: flex; align-items: center; }
+  .skills li i { color: #ff5722; margin-right: 10px; }
+
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+  .service-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; transition: all 0.3s ease; }
+  .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+  .service-card h3 { color: #ff5722; margin-bottom: 10px; }
+
+  .portfolio ul { list-style: disc inside; padding-left: 20px; font-size: 18px; }
+
+  .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 20px; }
+  .testimonial { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); font-style: italic; transition: all 0.3s ease; }
+  .testimonial:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.12); }
+  .testimonial .author { margin-top: 15px; font-weight: 700; color: #001f4d; font-style: normal; }
+
+  .contact-info { font-size: 18px; margin-bottom: 10px; }
+
+  footer { background: #1a1a1a; color: #fff; text-align: center; padding: 50px 15px; font-size: 14px; }
+  .footer-container { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+  .footer a { margin: 0 10px; transition: all 0.3s ease; }
+  .footer a:hover { transform: scale(1.2); }
+  .social-icon { width: 28px; height: 28px; filter: invert(100%); vertical-align: middle; }
+
+  .footer-form { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 450px; margin-top: 15px; }
+  .footer-form input, .footer-form textarea { padding: 14px; border-radius: 6px; border: none; font-size: 14px; width: 100%; }
+  .footer-form textarea { resize: vertical; min-height: 100px; }
+  .footer-form button { padding: 14px; border: none; border-radius: 6px; background-color: #ff5722; color: #fff; font-weight: 600; cursor: pointer; }
+  .footer-form button:hover { background-color: #e64a19; transform: translateY(-2px); }
+
+  @media(max-width:768px){ header h1{font-size:36px;} h2{font-size:24px;} }
+  @media(max-width:480px){ nav{flex-direction:column; gap:12px;} }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Helping Busy Entrepreneurs Stay Organized, Profitable & Stress-Free</h1>
+  <p>MBA-qualified Virtual Assistant providing administrative, financial, and digital support so you can focus on growing your business.</p>
+  <a href="#contact" class="cta-button">Hire Me Today</a>
+</header>
+
+<div class="container">
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello, I’m <strong>Nafula .F. Grace</strong>, a certified Virtual Assistant with an <strong>MBA in Finance</strong> and a <strong>BSc in Business Management</strong>. I support entrepreneurs, executives, and growing businesses by handling operations, finances, and digital tasks with professionalism, accuracy, and confidentiality.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Expertise</h2>
+  <div class="skills">
+    <ul>
+      <li><i class="fas fa-envelope"></i>Administrative Support: Email, scheduling, calendar, document management</li>
+      <li><i class="fas fa-chart-line"></i>Financial Management: Budgeting, invoicing, bookkeeping, cashflow reporting</li>
+      <li><i class="fas fa-share-alt"></i>Social Media Management: Content creation, scheduling, engagement, analytics</li>
+      <li><i class="fas fa-bullhorn"></i>Digital Marketing: Email campaigns, lead generation, landing pages, SEO basics</li>
+      <li><i class="fas fa-tasks"></i>Project & Client Management: Trello, Asana, Slack, Notion</li>
+      <li><i class="fas fa-headset"></i>Customer Support: CRM management, client inquiries, feedback handling</li>
+      <li><i class="fas fa-tools"></i>Tools & Software: Microsoft Office, Google Workspace, Canva, Zoom, HubSpot</li>
+    </ul>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Services & Pricing</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>Basic VA Support</h3>
+      <p>Email management, scheduling, calendar updates.</p>
+      <p><strong>$20 / hr</strong></p>
+    </div>
+    <div class="service-card">
+      <h3>Advanced VA & Social Media</h3>
+      <p>Content creation, posting, engagement, analytics.</p>
+      <p><strong>$30 / hr</strong></p>
+    </div>
+    <div class="service-card">
+      <h3>Premium Business Support</h3>
+      <p>Admin, finance, research, workflow automation.</p>
+      <p><strong>$50 / hr</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio & Results</h2>
+  <ul>
+    <li>Increased lead generation by <strong>25%</strong> for clients</li>
+    <li>Saved clients <strong>10–15 hours/week</strong> through automation</li>
+    <li>Managed <strong>5+ concurrent projects</strong> with zero missed deadlines</li>
+    <li>Delivered detailed financial dashboards for SMEs</li>
+  </ul>
+</section>
+
+<section id="testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      <p>“Nafula is an outstanding Virtual Assistant. She streamlined our workflow and boosted team productivity.”</p>
+      <div class="author">– Michael Smith, CEO, TechStart Inc.</div>
+    </div>
+    <div class="testimonial">
+      <p>“Her financial expertise saved us hours of work every week. Highly recommend!”</p>
+      <div class="author">– Sarah Johnson, Founder, GreenLeaf Marketing</div>
+    </div>
+    <div class="testimonial">
+      <p>“Exceptional administrative support. Always reliable and professional.”</p>
+      <div class="author">– David Kimani, Operations Manager, Nairobi Solutions</div>
+    </div>
+    <div class="testimonial">
+      <p>“Nafula helped us grow our social media presence and engage with our audience effectively.”</p>
+      <div class="author">– Emily Roberts, Marketing Director, Global Ventures</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p class="contact-info"><strong>Phone:</strong> +254 797 196 897</p>
+  <p class="contact-info"><strong>Email:</strong> nafulawabwire.n@gmail.com</p>
+  <p class="contact-info"><strong>WhatsApp:</strong> <a href="https://wa.me/254797196897" target="_blank">Chat on WhatsApp</a></p>
+  <a href="mailto:nafulawabwire.n@gmail.com" class="cta-button">Send Me an Email</a>
+</section>
+
+</div>
+
+<footer>
+  <div class="footer-container">
+    <p>&copy; <span id="year"></span> Nafula .F. Grace | MBA-Qualified Virtual Assistant</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/gnafulafaith?trk=contact-info" target="_blank" aria-label="LinkedIn">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" class="social-icon">
+      </a>
+      <a href="https://wa.me/254797196897" target="_blank" aria-label="WhatsApp">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" class="social-icon">
+      </a>
+      <a href="mailto:nafulawabwire.n@gmail.com" aria-label="Email">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" class="social-icon">
+      </a>
+    </div>
+    <form class="footer-form" id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <p id="formMessage" style="color:#ff5722;font-weight:bold;"></p>
+    </form>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("formMessage").textContent = "Thank you! Your message has been sent.";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
